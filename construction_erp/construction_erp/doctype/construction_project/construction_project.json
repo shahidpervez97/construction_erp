@@ -10,12 +10,14 @@
   "client_name",
   "client_contact",
   "site_address",
+  "column_break_1",
   "project_manager",
   "status",
-  "column_break_1",
   "start_date",
   "expected_end_date",
-  "approved_budget"
+  "budget_section",
+  "approved_budget",
+  "budget_lines"
  ],
  "fields": [
   {
@@ -65,8 +67,9 @@
   {
    "fieldname": "approved_budget",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Approved Budget",
-   "reqd": 1
+   "read_only": 1
   },
   {
    "fieldname": "column_break_1",
@@ -77,12 +80,24 @@
    "fieldtype": "Date",
    "label": "Start Date",
    "reqd": 1
+  },
+  {
+   "fieldname": "budget_section",
+   "fieldtype": "Section Break",
+   "label": "Budget"
+  },
+  {
+   "fieldname": "budget_lines",
+   "fieldtype": "Table",
+   "label": "Budget Lines",
+   "options": "Project Budget Line",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-24 04:37:49.250718",
+ "modified": "2026-11-24 05:09:32.362344",
  "modified_by": "Administrator",
  "module": "Construction ERP",
  "name": "Construction Project",
