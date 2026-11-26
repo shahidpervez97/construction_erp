@@ -97,7 +97,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-24 05:09:32.362344",
+ "modified": "2026-11-26 18:56:32.868186",
  "modified_by": "Administrator",
  "module": "Construction ERP",
  "name": "Construction Project",
@@ -119,7 +119,9 @@
  ],
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "project_name"
 }
