@@ -55,7 +55,7 @@ class PurchaseOrder(Document):
         self.total_amount = total
 
     def set_status(self):
-        if self.docstatus == 0:
+        if self.docstatus == 0 and not self.status:
             self.status = "Draft"
         elif self.docstatus == 1:
             self.status = "Approved"
